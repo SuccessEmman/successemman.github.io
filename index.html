@@ -3,73 +3,258 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PORTFOLIO</title>
+    <title>Success Emmanuel | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <ul>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#hero-section" class="logo">Success Emmanuel</a>
+
+        <ul class="nav-links">
           <li><a href="#hero-section">Home</a></li>
-          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#about-me">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
+
+        <a href="#contact" class="nav-btn">Contact Me</a>
       </nav>
     </header>
 
     <main>
-      <section id="hero-section">
-        <h1>SUCCESS EMMANUEL</h1>
-        <p>
-          Software Developer | Full Stack Developer | Game Developer passionate
-          about creating meaningful technology that serves people and our
-          communities.
-        </p>
+      <!-- HERO -->
+      <section id="hero-section" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text reveal">
+            <p class="signature">Success Emmanuel</p>
+
+            <h1>
+              Building software, games, and digital experiences with purpose.
+            </h1>
+
+            <p class="hero-subtext">
+              I’m a Computer Science student and software developer passionate
+              about full stack development, educational technology, and
+              interactive experiences that make a real impact.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="visual-card">
+              <div class="grid-overlay"></div>
+              <div class="shape shape-one"></div>
+              <div class="shape shape-two"></div>
+              <div class="shape shape-three"></div>
+
+              <div class="profile-wrapper">
+                <!-- Replace with your real image later if you want -->
+                <div class="profile-placeholder">
+                  <span>SE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="about-me">
-        <h2>About Me</h2>
-        <p>
-          I am a software developer with a passion for creating innovative
-          solutions that make a positive impact on people's lives. With
-          experience in full stack development and game development, I enjoy
-          working on projects that challenge me to think creatively and push the
-          boundaries of technology.
-        </p>
+      <!-- ABOUT -->
+      <section id="about-me" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">ABOUT ME</p>
+            <h2>Who I Am</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <p>
+                I am a software developer and Computer Science student who
+                enjoys building meaningful technology from the ground up. My
+                interests span web development, backend systems, educational
+                tools, and game development.
+              </p>
+
+              <p>
+                I love turning ideas into real experiences that are clean,
+                functional, and impactful. Whether I’m building a web app,
+                designing a game, or creating tools that help others learn, I’m
+                always excited to grow and create.
+              </p>
+            </div>
+
+            <div class="about-highlights reveal">
+              <div class="info-card">
+                <h3>Focus Areas</h3>
+                <p>
+                  Full Stack Development, Game Development, Educational Tech
+                </p>
+              </div>
+
+              <div class="info-card">
+                <h3>Current Goal</h3>
+                <p>
+                  Building a strong developer portfolio and growing real-world
+                  project experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="projects">
-        <h2>Projects</h2>
-        <ul>
-          <li>
-            <strong>Project 1:</strong> A web application that helps users track
-            their fitness goals and provides personalized workout plans.
-          </li>
-          <li>
-            <strong>Project 2:</strong> A mobile game that combines
-            puzzle-solving with adventure elements, designed to engage players
-            of all ages.
-          </li>
-          <li>
-            <strong>Project 3:</strong> An open-source library for simplifying
-            data visualization in JavaScript, making it easier for developers to
-            create interactive charts and graphs.
-          </li>
-        </ul>
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">PORTFOLIO</p>
+            <h2>Discover What I’ve Created</h2>
+            <p class="section-description">
+              These projects reflect my passion for innovation, problem-solving,
+              and creating digital experiences that matter.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <p class="project-number">01</p>
+              <h3>Programming Principles Aid</h3>
+              <p>
+                An educational platform designed to help students practice
+                coding concepts, track progress, and strengthen their
+                understanding of programming foundations.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+              </div>
+              <a href="#" class="project-link">Project Link Coming Soon</a>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-number">02</p>
+              <h3>Unity Tower Defense Game</h3>
+              <p>
+                A collaborative game development project focused on gameplay,
+                design, and interactive systems that create an engaging player
+                experience.
+              </p>
+              <div class="project-tags">
+                <span>Unity</span>
+                <span>C#</span>
+                <span>Game Design</span>
+              </div>
+              <a href="#" class="project-link">Project Link Coming Soon</a>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-number">03</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive portfolio website designed and built from scratch
+                to showcase my background, projects, skills, and growth as a
+                developer.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="#" class="project-link">You’re Viewing It</a>
+            </article>
+          </div>
+        </div>
       </section>
 
-      <section id="contact">
-        <address>
-          <h2>Contact Information</h2>
-          <p>
-            Email:
-            <a href="mailto:lambanosuccess18@gmail.com"
-              >lambanosuccess18@gmail.com</a
-            >
-          </p>
-        </address>
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">SKILLS</p>
+            <h2>Tech Stack</h2>
+          </div>
+
+          <div class="skills-wrap reveal">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>C</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>PostgreSQL</span>
+            <span>Unity</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">CONTACT</p>
+            <h2>Let’s Connect</h2>
+            <p class="section-description">
+              I’m always open to connecting, collaborating, and exploring new
+              opportunities.
+            </p>
+          </div>
+
+          <div class="contact-card reveal">
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:lambanosuccess18@gmail.com">
+                lambanosuccess18@gmail.com
+              </a>
+            </p>
+
+            <p>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/SuccessEmman" target="_blank">
+                github.com/SuccessEmman
+              </a>
+            </p>
+
+            <p>
+              <strong>LinkedIn:</strong>
+              <a
+                href="https://linkedin.com/in/success-emmanuel-335207292"
+                target="_blank"
+              >
+                linkedin.com/in/success-emmanuel-335207292
+              </a>
+            </p>
+          </div>
+        </div>
       </section>
     </main>
-    <footer>&copy; 2026 SUCCESS EMMANUEL. All rights reserved.</footer>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Success Emmanuel. Built from scratch with HTML, CSS, and
+        JavaScript.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
